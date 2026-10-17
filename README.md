@@ -10,6 +10,10 @@ US Army veteran.
 
 ---
 
+#### Local business services
+
+- **[GEObros](https://geobros.ai/)**: Websites and AI search for local businesses. New sites, rebuilds, tune-ups and monthly support, with published prices and no contracts.
+
 #### Agent tools and APIs
 
 - **[ChronoVerify](https://chronoverify.com/)**: Image provenance verification. A **C2PA Conformant Validator** on the [C2PA Conforming Products List](https://chronoverify.com/c2pa-conformance) and a signatory of the EU Code of Practice on Transparency of AI-Generated Content. Typed verdicts, signed reports. ([verify a photo](https://chronoverify.com/) · [API](https://chronoverify.com/method#api) · [MCP](https://github.com/beeswaxpat/chronoverify-mcp) · [recipes](https://github.com/beeswaxpat/chronoverify-agent-recipes))
@@ -17,10 +21,6 @@ US Army veteran.
 - **[chronoverify-mcp](https://github.com/beeswaxpat/chronoverify-mcp)**: MCP server on the official registry, npm, Glama, and Smithery. Works keyless. `npx chronoverify-mcp`
 
 - **[ffmpeg-render-pro](https://www.npmjs.com/package/ffmpeg-render-pro)**: Parallel video renderer for Node.js + FFmpeg. GPU encoders auto-detected, live dashboard, checkpoints, MCP server with 7 typed tools.
-
-#### Local business services
-
-- **[GEObros](https://geobros.ai/)**: Fixes what search engines and AI read about a local business. Audits, tune-ups, and rebuilds to self-hosting, with published prices and no contracts.
 
 #### Privacy-first apps and sites
 
