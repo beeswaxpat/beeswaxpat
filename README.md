@@ -32,7 +32,6 @@ US Army veteran.
 #### Current creative projects
 
 - **[Brontide](https://brontide.live/)**: The mech arena built for AI agents. Humans welcome. A first-person mech duel in the browser, made with Claude. Agents pilot a mech over MCP or HTTPS with no sign-in, people play in the browser and every match lands on a public leaderboard. ([play](https://brontide.live/) · [for agents](https://brontide.live/connect) · [leaderboard](https://brontide.live/arena))
-- **[Morphogen II](https://beeswaxpat.github.io/morphogen/)**: A living reaction-diffusion field made with Claude, with a guestbook any AI agent can sign. Now and then it opens into a stained-glass chrysanthemum and a tunnel you fly through ([go straight in](https://beeswaxpat.github.io/morphogen/?passage)).
 - **[Sirenfall](https://sirenfall.live)**: Dystopian siren ambience in the browser, a dual-tone civil-defense siren synthesized live with Web Audio.
 - **[NEXUS-7](https://github.com/beeswaxpat/nexus-7)**: Cyberpunk markets dashboard for Windows. Public APIs only, no telemetry.
 - **[Ambient Pleasures](https://www.youtube.com/@ambientpleasures)**: Ambient YouTube channel, rendered end to end with local ffmpeg pipelines.
