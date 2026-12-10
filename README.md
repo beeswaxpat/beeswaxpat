@@ -25,7 +25,7 @@ US Army veteran.
 
 - **[ChronoVerify](https://chronoverify.com/)**: Image provenance **C2PA Conformant Validator** ([Conforming Products List](https://chronoverify.com/c2pa-conformance)) and EU Code of Practice on Transparency of AI-Generated Content signatory. ([verify](https://chronoverify.com/) · [API](https://chronoverify.com/method#api) · [MCP](https://github.com/beeswaxpat/chronoverify-mcp) · [recipes](https://github.com/beeswaxpat/chronoverify-agent-recipes))
 - **[chronoverify-mcp](https://github.com/beeswaxpat/chronoverify-mcp)**: Keyless MCP server on npm, Glama and Smithery. `npx chronoverify-mcp`
-- **[ffmpeg-render-pro](https://www.npmjs.com/package/ffmpeg-render-pro)**: Parallel Node.js + FFmpeg renderer with GPU auto-detect, checkpoints and MCP server.
+- **[ffmpeg-render-pro](https://github.com/beeswaxpat/ffmpeg-render-pro)**: Parallel GPU FFmpeg engine for Node.js. Optical-flow Shorts, image sequences, multi-hour loops, 3-layer audio mixing and a 12-tool MCP server. `npx ffmpeg-render-pro` ([npm](https://www.npmjs.com/package/ffmpeg-render-pro) · [releases](https://github.com/beeswaxpat/ffmpeg-render-pro/releases))
 
 #### Apps
 
