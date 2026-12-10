@@ -12,7 +12,7 @@ US Army veteran.
 
 #### Services
 
-- **[GEObros](https://geobros.ai/)**: Websites and AI search for local businesses. New sites, rebuilds, tune-ups and monthly support, with published prices and no contracts.
+- **[GEObros](https://geobros.ai/)**: Websites and AI search for local businesses. New sites, rebuilds, tune-ups and monthly support, with no contracts.
 
 #### Developer tools
 
