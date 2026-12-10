@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg?v=2" alt="BEESWAX PAT: agentic, privacy-first, honey-powered" width="750">
+  <img src="banner.svg?v=3" alt="BEESWAX PAT: agentic, privacy-first, honey-powered" width="750">
 </p>
 
 Founder, builder, custom software developer. GEO business optimizer.
