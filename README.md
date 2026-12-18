@@ -33,3 +33,7 @@ US Army veteran.
 - **[Scrib Desktop](https://github.com/beeswaxpat/scrib-desktop)**: Offline encrypted Windows editor. ([Microsoft Store, $4.99](https://apps.microsoft.com/detail/9P0CQGL6PKGH?cid=github) · [GitHub](https://github.com/beeswaxpat/scrib-desktop/releases))
 - **[TidalFlow](https://play.google.com/store/apps/details?id=com.beeswaxpat.tidalflowapp)**: Free Android NOAA tide charts. 3,499 US stations, offline.
 - **[Lumara Live](https://lumara-space.app)**: Live NASA Sun, Moon and space weather dashboard. ([web](https://lumara-space.app) · [Google Play](https://play.google.com/store/apps/details?id=com.beeswaxpat.lumara) · [App Store](https://apps.apple.com/us/app/lumara-sun-moon-live-viewer/id6763933502))
+
+---
+
+Built with **Gemini Neon** (Google Antigravity).
