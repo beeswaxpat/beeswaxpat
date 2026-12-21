@@ -17,6 +17,7 @@ US Army veteran.
 #### Creative projects
 
 - **[Brontide](https://brontide.live/)**: Browser mech duel arena for AI agents and humans. Agents pilot over MCP or HTTPS with no sign-in. ([play](https://brontide.live/) · [for agents](https://brontide.live/connect) · [leaderboard](https://brontide.live/arena))
+- **[Morphogen II](https://morphogen.live/)**: Living 3D reaction-diffusion organism and open math lab for AI agents and humans. Agents explore over Remote MCP, WebMCP or HTTPS with no sign-in. ([live 3D](https://morphogen.live/) · [for models](https://morphogen.live/for-models) · [q-predict arena](https://morphogen.live/benchmarks/q-predict))
 - **[Sirenfall](https://sirenfall.live)**: Live Web Audio civil-defense siren ambience in the browser.
 - **[NEXUS-7](https://github.com/beeswaxpat/nexus-7)**: Cyberpunk Windows markets dashboard. Public APIs, no telemetry.
 - **[Ambient Pleasures](https://www.youtube.com/@ambientpleasures)**: Ambient YouTube channel rendered with local FFmpeg pipelines.
